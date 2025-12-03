@@ -1,6 +1,6 @@
 export default {
     background: {
-        domain: 'starter.sopia.dev',
+        domain: 'loop.sopia.dev',
         baseDir: 'apps/background',
         entry: 'index.ts',
         output: {

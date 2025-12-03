@@ -1,9 +1,9 @@
 {
-  "name": "sopia-bundle-starter",
-  "name:ko": "소피아 번들 시작팩",
-  "description": "this is descript",
-  "description:ko": "이건 디스크립션입니다.",
-  "version": "0.0.0",
+  "name": "loop",
+  "name:ko": "반복 번들",
+  "description": "Send text repeatly",
+  "description:ko": "채팅을 반복적으로 보냅니다. 영구 저장, UI 설정이 지원됩니다.",
+  "version": "2.0.0",
   "license": "MIT",
   "packageManager": "pnpm@10.21.0",
   "scripts": {
@@ -12,7 +12,8 @@
     "clean": "turbo run clean",
     "watch": "turbo run watch",
     "dev": "concurrently \"node tools/watch-config.mjs\" \"turbo run dev\"",
-    "preinstall": "npx only-allow pnpm"
+    "preinstall": "npx only-allow pnpm",
+    "postbuild": "cross-env NODE_ENV=production node tools/build.mjs"
   },
   "release-note": {},
   "private": true,
