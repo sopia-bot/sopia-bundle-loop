@@ -1,11 +1,11 @@
+import { LoopList } from './components/LoopList';
 
 function App() {
-
   return (
-    <div className="flex justify-center items-center w-full h-[100vh]">
-      <h1 className="text-white text-3xl font-bold">Hello Tailwindcss</h1>
+    <div className="min-h-screen bg-background">
+      <LoopList />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
